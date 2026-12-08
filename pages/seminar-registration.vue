@@ -22,6 +22,16 @@
                             <li>報名本次學術大會之會員，已繳清 116 年度年費者及永久會員，可獲贈精美紀念品一份。(限大會當日本人領取，大會後恕不補發，另持委託書無法代領大會紀念品)</li>
                             <li>限本人現場簽到，請勿代簽。</li>
                         </ol>
+
+                        <div class="fee-status">
+                            <p class="instructions-title">會員年費狀態查詢</p>
+                            <p>請於報名前，先點選下方連結，確認個人會員類別及 116 年度常年會費繳納狀態。</p>
+                            <p><strong>查詢方式：</strong>請以完整會員編號查詢，姓名欄位以「O」遮蔽其中一個字。</p>
+                            <p>一般會員尚未繳納 116 年度常年會費者，請於大會報名時一併繳納，並勾選「本次報名繳交」。</p>
+                            <a class="fee-status-link"
+                                href="https://docs.google.com/spreadsheets/d/1O9IWiEuzj4-PKQrB8uT6mQoujImB9cMW/edit?usp=sharing&ouid=118060478050968866400&rtpof=true&sd=true"
+                                target="_blank" rel="noopener noreferrer">點此查詢會員年費狀態</a>
+                        </div>
                         <!-- <p>中華針灸醫學會 聯絡方式：04-22367990　cmedassacu@gmail.com</p> -->
                     </div>
 
@@ -768,6 +778,31 @@ onUnmounted(() => {
             ol {
                 padding-left: 1.4rem;
                 margin: 0 0 0.5rem;
+            }
+
+            .fee-status {
+                margin-top: 0.8rem;
+                padding-top: 0.8rem;
+                border-top: 1px dashed $main-color;
+
+                p {
+                    margin: 0 0 0.3rem;
+                }
+
+                .fee-status-link {
+                    display: inline-block;
+                    margin-top: 0.4rem;
+                    padding: 0.4rem 1rem;
+                    border-radius: 8px;
+                    background-color: #1C4587;
+                    color: white;
+                    text-decoration: none;
+                    font-weight: 600;
+
+                    &:hover {
+                        opacity: 0.85;
+                    }
+                }
             }
         }
 
