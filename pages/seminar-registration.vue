@@ -577,6 +577,16 @@ const submit = async (formEl: FormInstance | undefined) => {
             formData.workshopCodes = [formData.value1, formData.value2, formData.value3]
                 .filter((code): code is string => !!code && code !== 'NONE')
 
+            // 三個場次皆選「不參加」時不允許送出
+            if (formData.workshopCodes.length === 0) {
+                ElNotification.warning({
+                    title: '無法送出',
+                    message: '請至少選擇參加一個場次',
+                    duration: 3000,
+                });
+                return
+            }
+
             const feePreviewRes = await CSRrequest.post('/member/fee-preview', {
                 body: {
                     country: formData.country,
