@@ -6,6 +6,10 @@
         <div class="main-section">
             <el-form class="login-form" ref="formRef" :model="loginInfo" :rules="formRule"
                 :label-position="formatLabelPosition">
+                <div class="login-instructions">
+                    <p class="instructions-title">首次使用本會網站，請先完成帳號註冊</p>
+                    <p>請點選下方「註冊」，建立個人帳號(填寫個人資料、設定帳號和密碼)</p>
+                </div>
                 <div class="nationality-select">
                     <!-- <el-button :class="{ active: attendeeType === 0 }" @click="attendeeType = 0">
                         國內與會者 Domestic Attendee
@@ -212,6 +216,26 @@ onUnmounted(() => {
             box-shadow: 8px 10px 10px 0 rgba(0, 0, 0, 0.4);
 
             gap: 1px;
+
+            .login-instructions {
+                max-width: 32rem;
+                margin: 1rem 0;
+                padding: 0.9rem 1rem;
+                border: 1px solid $main-color;
+                border-radius: 14px;
+                font-size: 0.95rem;
+                font-weight: 600;
+                line-height: 1.7;
+
+                p {
+                    margin: 0;
+                }
+
+                .instructions-title {
+                    font-size: 1.1rem;
+                    margin-bottom: 0.4rem;
+                }
+            }
 
             :deep(.el-form-item) {
                 margin-bottom: 1rem;
