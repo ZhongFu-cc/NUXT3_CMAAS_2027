@@ -25,6 +25,12 @@
                 </div>
                 <div class="link-item-text">{{ $t('submissionMethod') }}</div>
             </nuxt-link>
+            <nuxt-link to="/workshop" class="link-item item3">
+                <div class="item-image-box">
+                    <img class="link-item" src="@/assets/img/CalendarHeatMap.svg">
+                </div>
+                <div class="link-item-text">{{ $t('workshopInformation') }}</div>
+            </nuxt-link>
         </div>
     </div>
 </template>
