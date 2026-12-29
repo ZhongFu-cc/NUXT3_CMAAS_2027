@@ -7,6 +7,10 @@
             <p>淬煉三十，首航東亞，針行世界</p>
         </section>
 
+        <el-card class="section">
+            <p class="notice">※ 影片上傳截止</p>
+        </el-card>
+
         <!-- 活動說明 -->
         <el-card class="section">
             <template #header>
@@ -103,7 +107,7 @@
             <h3>準備好了嗎？</h3>
             <p>請點擊下方按鈕前往影片上傳頁面。</p>
 
-            <el-button type="primary" size="large" @click="goToUpload">
+            <el-button disabled type="primary" size="large" @click="goToUpload">
                 影片上傳
             </el-button>
         </section>
@@ -144,6 +148,12 @@ const goToUpload = () => {
 
 .section {
     margin-bottom: 1.5rem;
+}
+
+.notice {
+    color: #d9534f;
+    font-weight: bold;
+    text-align: center;
 }
 
 .spec-grid {
